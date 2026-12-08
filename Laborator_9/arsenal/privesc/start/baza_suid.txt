@@ -1,0 +1,10 @@
+# Binare SUID implicite pe sistemul curat de referinta
+/bin/mount
+/bin/su
+/bin/umount
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/gpasswd
+/usr/bin/newgrp
+/usr/bin/passwd
+/usr/bin/sudo

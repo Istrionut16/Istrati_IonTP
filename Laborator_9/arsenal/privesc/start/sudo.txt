@@ -1,0 +1,4 @@
+# Reguli sudo -l
+ana: (ALL) NOPASSWD: /usr/bin/find
+www-data: (root) NOPASSWD: /usr/bin/vim.basic
+ana: (ALL : ALL) /usr/bin/apt
